@@ -20,7 +20,7 @@ export function Contact() {
             <Linkedin className="h-4 w-4" />
           </a>
           <a
-            href="https://github.com/johndoe"
+            href="https://github.com/Th3C0D3B734K37/portfolio-temp/"
             className="hover:text-[var(--accent-color)] transition-colors"
             aria-label="GitHub"
           >
@@ -32,7 +32,7 @@ export function Contact() {
           ॐ नमो भगवते वासुदेवाय
         </div>
 
-        <p className="text-xs text-muted-foreground">johndoe</p>
+        <p className="text-xs text-muted-foreground">Th3C0D3B734K37</p>
       </div>
     </footer>
   )
