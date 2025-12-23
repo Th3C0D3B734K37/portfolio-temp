@@ -12,14 +12,14 @@ export function Navigation() {
       <div className="mx-auto max-w-3xl px-5 py-3 md:px-8">
         <div className="flex items-center justify-between">
           <Link href="/" className="text-sm font-normal group">
-            <span>gayathra.</span>
-            <span className="group-hover:text-[var(--accent-green)]">bhatt</span>
+            <span>john.</span>
+            <span className="group-hover:text-[var(--accent-color)]">doe</span>
           </Link>
 
           <div className="flex items-center gap-3">
             <button
               onClick={toggleTheme}
-              className="text-muted-foreground hover:text-[var(--accent-green)] transition-colors"
+              className="rounded-md p-2 text-muted-foreground hover:text-[var(--accent-color)] transition-colors"
               aria-label="Toggle theme"
             >
               {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}

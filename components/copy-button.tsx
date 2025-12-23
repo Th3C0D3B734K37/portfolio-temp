@@ -19,7 +19,7 @@ export function CopyButton({ text }: { text: string }) {
   return (
     <button
       onClick={handleCopy}
-      className="absolute right-2 top-2 p-1.5 rounded bg-background/80 hover:bg-background text-muted-foreground hover:text-[var(--accent-green)] transition-all opacity-0 group-hover:opacity-100 focus:opacity-100 focus:outline-none focus:ring-1 focus:ring-[var(--accent-green)]"
+      className="absolute right-2 top-2 p-1.5 rounded bg-background/80 hover:bg-background text-muted-foreground hover:text-[var(--accent-color)] transition-all opacity-0 group-hover:opacity-100 focus:opacity-100 focus:outline-none focus:ring-1 focus:ring-[var(--accent-color)]"
       aria-label="Copy code"
     >
       {copied ? <Check className="h-3 w-3" /> : <Copy className="h-3 w-3" />}

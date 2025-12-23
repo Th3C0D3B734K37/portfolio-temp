@@ -27,7 +27,7 @@ export default function BlogPage() {
 
             <Link
               href="/"
-              className="inline-block text-sm text-muted-foreground hover:text-[var(--accent-green)] transition-colors"
+              className="inline-block text-sm text-muted-foreground hover:text-[var(--accent-color)] transition-colors"
             >
               ← back home
             </Link>

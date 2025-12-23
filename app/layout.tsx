@@ -3,6 +3,12 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import "./globals.css"
 
+const _metadataBase = (() => {
+  const envUrl = process.env.NEXT_PUBLIC_SITE_URL ?? process.env.SITE_URL
+  if (envUrl) return new URL(envUrl)
+  return new URL("http://localhost:3000")
+})()
+
 const _geist = Geist({
   subsets: ["latin"],
   display: "swap",
@@ -15,35 +21,32 @@ const _geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Gayathra Bhatt — SOC Analyst & Cybersecurity Professional",
+  metadataBase: _metadataBase,
+  title: "John Doe — Software Developer & Engineer",
   description:
-    "SOC-focused cybersecurity professional skilled in SIEM monitoring, threat detection, and incident response",
+    "Full-stack developer skilled in modern web technologies and software engineering",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Gayathra Bhatt — SOC Analyst",
-    description: "SOC-focused cybersecurity professional in Delhi",
+    title: "John Doe — Software Developer",
+    description: "Full-stack developer in San Francisco",
     type: "website",
-  },
-  twitter: {
-    card: "summary",
-    title: "Gayathra Bhatt — SOC Analyst",
-    description: "SOC-focused cybersecurity professional in Delhi",
-  },
-  icons: {
-    icon: [
+    url: "/",
+    images: [
       {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "John Doe — Software Developer",
       },
     ],
-    apple: "/apple-icon.png",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "John Doe — Software Developer",
+    description: "Full-stack developer in San Francisco",
+    images: ["/twitter-image"],
   },
 }
 

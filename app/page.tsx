@@ -16,34 +16,38 @@ export default function Page() {
 
           <div className="mt-12 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
             <a
-              href="/Gayathra_Bhatt_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-foreground hover:text-[var(--accent-green)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
+              href="/resume.pdf"
+              className="text-foreground hover:text-[var(--accent-color)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
             >
               resume ↗
             </a>
             <Link
               href="/work"
-              className="text-foreground hover:text-[var(--accent-green)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
+              className="text-foreground hover:text-[var(--accent-color)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
             >
               work ↗
             </Link>
             <Link
+              href="/projects"
+              className="text-foreground hover:text-[var(--accent-color)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
+            >
+              projects ↗
+            </Link>
+            <Link
               href="/certifications"
-              className="text-foreground hover:text-[var(--accent-green)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
+              className="text-foreground hover:text-[var(--accent-color)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
             >
               certs ↗
             </Link>
             <Link
               href="/blog"
-              className="text-foreground hover:text-[var(--accent-green)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
+              className="text-foreground hover:text-[var(--accent-color)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
             >
               blog ↗
             </Link>
             <Link
               href="/interests"
-              className="text-foreground hover:text-[var(--accent-green)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
+              className="text-foreground hover:text-[var(--accent-color)] transition-colors underline decoration-1 underline-offset-4 whitespace-nowrap"
             >
               interests ↗
             </Link>

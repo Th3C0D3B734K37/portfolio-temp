@@ -1,23 +1,23 @@
 const skillCategories = [
   {
-    category: "siem & monitoring",
-    skills: "splunk, wazuh, osquery",
+    category: "frontend",
+    skills: "react, next.js, typescript, tailwind css",
   },
   {
-    category: "endpoint security",
-    skills: "sysmon, windows event logs, linux audit logs, edr concepts",
+    category: "backend",
+    skills: "node.js, express, postgresql, mongodb",
   },
   {
-    category: "network analysis",
-    skills: "wireshark, tcpdump, nmap, snort, netcat",
+    category: "tools",
+    skills: "git, docker, aws, netlify",
   },
   {
-    category: "scripting",
-    skills: "python, bash, powershell",
+    category: "languages",
+    skills: "javascript, python, sql, html/css",
   },
   {
-    category: "frameworks",
-    skills: "mitre att&ck, nist csf",
+    category: "concepts",
+    skills: "rest apis, responsive design, testing, ci/cd",
   },
 ]
 

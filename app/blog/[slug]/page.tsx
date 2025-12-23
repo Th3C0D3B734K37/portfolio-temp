@@ -25,7 +25,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
               <p className="text-sm text-muted-foreground">post not found</p>
               <Link
                 href="/blog"
-                className="inline-block text-sm text-muted-foreground hover:text-[var(--accent-green)] transition-colors"
+                className="inline-block text-sm text-muted-foreground hover:text-[var(--accent-color)] transition-colors"
               >
                 ← back to blog
               </Link>
@@ -55,7 +55,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             <div className="pt-8 border-t border-border">
               <Link
                 href="/blog"
-                className="inline-block text-sm text-muted-foreground hover:text-[var(--accent-green)] transition-colors"
+                className="inline-block text-sm text-muted-foreground hover:text-[var(--accent-color)] transition-colors"
               >
                 ← back to blog
               </Link>

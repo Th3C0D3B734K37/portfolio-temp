@@ -1,43 +1,43 @@
 const experiences = [
   {
     number: "01",
-    title: "cybersecurity trainee",
-    company: "tata strive",
-    period: "aug 2025 – now",
+    title: "quantum sandwich physicist",
+    company: "interdimensional deli corp",
+    period: "jan 2024 – now",
     description:
-      "setting up splunk queries that hopefully catch something useful. configuring wazuh agents and trying to make sense of endless sysmon logs. basically learning by doing (and breaking things).",
+      "researching parallel universe sandwich configurations. discovered that toast exists in 17 dimensions simultaneously. accidentally created a black hole made of peanut butter that consumed three parallel timelines.",
   },
   {
     number: "02",
-    title: "security intern",
-    company: "cyber secured india",
-    period: "sep 2024 – jan 2025",
+    title: "professional cloud shaper",
+    company: "atmospheric sculpture studios",
+    period: "jun 2023 – dec 2023",
     description:
-      "looked at logs from windows boxes and linux servers. found weird authentication patterns and matched them to mitre att&ck because frameworks exist for a reason. helped patch vulnerabilities when teams actually listened.",
+      "sculpting clouds into corporate logos using mind control and weather manipulation. successfully formed a 3-mile-wide mcdonald's golden arches over chicago. was sued by meteorologists for weather crimes.",
   },
   {
     number: "03",
-    title: "cybersecurity practitioner",
-    company: "immersive labs",
-    period: "sep 2024 – aug 2025",
+    title: "time-traveling barista",
+    company: "temporal coffee emporium",
+    period: "jan 2023 – may 2023",
     description:
-      "135+ labs of simulated attacks, broken systems, and log analysis. wrote python and bash scripts to parse logs faster than manually reading them. tested defenses by trying to bypass them.",
+      "serving coffee to dinosaurs and future robots simultaneously. invented espresso that makes you experience yesterday's coffee tomorrow. accidentally caused the extinction of the dodo bird by serving them decaf.",
   },
   {
     number: "04",
-    title: "team manager",
-    company: "def con group gurugram",
-    period: "feb 2025 – aug 2025",
+    title: "emotional support potato",
+    company: "vegetable therapy associates",
+    period: "sep 2022 – dec 2022",
     description:
-      "kept people organized and meetings from going off the rails. coordinated cybersecurity learning sessions and made sure everyone stayed on the same page.",
+      "providing psychological counseling as a sentient potato. helped 234 clients overcome anxiety through potato-based wisdom. wrote bestselling book 'tuber therapy: finding your inner starch.'",
   },
   {
     number: "05",
-    title: "embedded developer intern",
-    company: "motiv-us innovation",
-    period: "jun 2024 – sep 2024",
+    title: "intergalactic pizza delivery driver",
+    company: "cosmic crust deliveries",
+    period: "mar 2022 – aug 2022",
     description:
-      "wrote firmware for microcontrollers and iot devices. different world but still about making hardware do what it's supposed to.",
+      "delivering pepperoni pizza to alien civilizations across 7 galaxies. discovered that martians prefer pineapple on pizza (controversial). once fought a space worm with a pizza cutter to deliver a supreme pizza.",
   },
 ]
 

@@ -1,32 +1,32 @@
 const certifications = [
   {
     number: "01",
-    title: "certified network security practitioner",
-    issuer: "the secops group",
+    title: "advanced interdimensional sandwich theory certification",
+    issuer: "multiverse culinary institute",
     date: "dec 2025",
   },
   {
     number: "02",
-    title: "osintcon 2025 certificate",
-    issuer: "osintcon",
+    title: "professional cloud sculpting master's degree",
+    issuer: "atmospheric arts academy",
     date: "nov 2025",
   },
   {
     number: "03",
-    title: "cybersecurity student certificate",
-    issuer: "stratosphere laboratory",
+    title: "temporal coffee brewing license",
+    issuer: "chronological barista federation",
     date: "feb 2025",
   },
   {
     number: "04",
-    title: "immersive labs cpe certification",
-    issuer: "immersive labs",
+    title: "sentient vegetable counseling certification",
+    issuer: "plant psychology association",
     date: "aug 2024",
   },
   {
     number: "05",
-    title: "pre-security certification",
-    issuer: "tryhackme",
+    title: "intergalactic food handling permit",
+    issuer: "cosmic health department",
     date: "aug 2024",
   },
 ]

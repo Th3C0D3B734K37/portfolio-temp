@@ -32,7 +32,7 @@ export function BlogContentRenderer({ content }: BlogContentRendererProps) {
                         <ul key={index} className="space-y-2 text-sm md:text-[15px] text-foreground/90">
                             {block.items.map((item, i) => (
                                 <li key={i} className="pl-4">
-                                    <span className="text-[var(--accent-green)]">→</span> {item}
+                                    <span className="text-[var(--accent-color)]">→</span> {item}
                                 </li>
                             ))}
                         </ul>
@@ -61,7 +61,7 @@ export function BlogContentRenderer({ content }: BlogContentRendererProps) {
                                 terminal
                             </div>
                             <pre className="overflow-x-auto rounded-none border border-border bg-card p-3 md:p-4 text-xs md:text-[13px] leading-relaxed">
-                                <code className="font-mono text-[var(--accent-green)]">{block.content}</code>
+                                <code className="font-mono text-[var(--accent-color)]">{block.content}</code>
                             </pre>
                         </div>
                     )
