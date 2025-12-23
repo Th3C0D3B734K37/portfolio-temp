@@ -32,7 +32,7 @@ export function Contact() {
           ॐ नमो भगवते वासुदेवाय
         </div>
 
-        <p className="text-xs text-muted-foreground">Th3C0D3B734K37</p>
+        <p className="text-xs text-muted-foreground">musashi</p>
       </div>
     </footer>
   )
