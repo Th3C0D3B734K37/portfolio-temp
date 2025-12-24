@@ -13,7 +13,7 @@ export function Contact() {
             <Mail className="h-4 w-4" />
           </a>
           <a
-            href="https://linkedin.com/in/johndoe"
+            href="https://linkedin.com/in/gayathra-bhatt"
             className="hover:text-[var(--accent-color)] transition-colors"
             aria-label="LinkedIn"
           >
